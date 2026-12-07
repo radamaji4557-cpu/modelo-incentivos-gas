@@ -1,0 +1,49 @@
+{
+ "1C": {
+  "bcf_horiz": 232.4,
+  "neto": 759.5,
+  "vpn": 434.2,
+  "export": 396.7,
+  "imp": 793.0,
+  "costo": 464.8,
+  "cov_pct": 37.6,
+  "first_def": 2032,
+  "sin_imp_vpn": 18.9,
+  "idh": 276.1,
+  "fp": 33.1,
+  "peak": 3.33,
+  "saldo2035": 66.1
+ },
+ "2C": {
+  "bcf_horiz": 381.2,
+  "neto": 1195.7,
+  "vpn": 681.0,
+  "export": 705.8,
+  "imp": 1199.8,
+  "costo": 762.3,
+  "cov_pct": 56.9,
+  "first_def": 2033,
+  "sin_imp_vpn": 62.5,
+  "idh": 485.2,
+  "fp": 58.2,
+  "peak": 5.46,
+  "agota": 2033,
+  "saldo2035": -206.3
+ },
+ "3C": {
+  "bcf_horiz": 641.5,
+  "neto": 1798.0,
+  "vpn": 1025.0,
+  "export": 1424.2,
+  "imp": 1587.5,
+  "costo": 1283.0,
+  "cov_pct": 75.3,
+  "first_def": 2034,
+  "sin_imp_vpn": 228.2,
+  "idh": 955.8,
+  "fp": 114.7,
+  "peak": 9.18,
+  "agota": 2031,
+  "saldo2035": -670.5
+ }
+}

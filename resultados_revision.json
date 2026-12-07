@@ -1,0 +1,129 @@
+{
+ "demora_2035_2027": [
+  156.4,
+  479.4,
+  288.0
+ ],
+ "demora_2035_2028": [
+  145.4,
+  493.4,
+  282.9
+ ],
+ "demora_2035_2029": [
+  133.1,
+  510.5,
+  281.8
+ ],
+ "demora_2035_2030": [
+  118.9,
+  520.1,
+  278.3
+ ],
+ "demora_2040_2027": [
+  194.8,
+  664.2,
+  348.8
+ ],
+ "demora_2040_2028": [
+  188.9,
+  702.7,
+  351.8
+ ],
+ "demora_2040_2029": [
+  182.2,
+  746.9,
+  359.6
+ ],
+ "demora_2040_2030": [
+  174.7,
+  788.8,
+  366.8
+ ],
+ "central_2040": {
+  "dq_bcf": 194.8,
+  "ingreso_export": 302.2,
+  "ingreso_mi": 31.4,
+  "importacion_evitada": 720.2,
+  "costo_incentivo": 389.6,
+  "neto": 664.2,
+  "idh_extra": 213.5,
+  "fpieeh_extra": 25.6,
+  "vpn_neto": 348.8
+ },
+ "fondo_central_2040": [
+  192.2,
+  null
+ ],
+ "2C_2040": [
+  495.1,
+  1744.2,
+  861.6
+ ],
+ "fondo_2C_2040": [
+  -373.2,
+  2034
+ ],
+ "cofin_2C_2040": 0.2,
+ "3C_2040": [
+  833.2,
+  2721.2,
+  1328.8
+ ],
+ "fondo_3C_2040": [
+  -991.3,
+  2031
+ ],
+ "cofin_3C_2040": 0.4,
+ "tornado_base": 288.0,
+ "tornado": [
+  [
+   "Precio de importaci\u00f3n (US$5,6 / 11 por MMBtu)",
+   229.2,
+   455.8
+  ],
+  [
+   "Precio de exportaci\u00f3n (US$5,5 / 7,5 por MMBtu)",
+   251.5,
+   324.4
+  ],
+  [
+   "Tasa de descuento (12% / 8%)",
+   262.9,
+   316.5
+  ],
+  [
+   "Inicio de producci\u00f3n SAN y MRG (2029 / 2027)",
+   281.8,
+   287.97126276840885
+  ],
+  [
+   "Volumen incremental (\u221230% / +30%)",
+   201.6,
+   374.4
+  ],
+  [
+   "Participaci\u00f3n fiscal (50% / 75%)",
+   287.97126276840885,
+   411.8
+  ],
+  [
+   "Producci\u00f3n base (+2 / \u22122 MMmcd)",
+   251.3,
+   348.1
+  ]
+ ],
+ "niveles": {
+  "Gobernaciones": 44.8,
+  "Municipios": -19.8,
+  "Universidades": -4.9,
+  "TGN y YPFB": 434.6,
+  "FPIEEH (12% del IDH adicional)": 24.8
+ },
+ "niveles_suma": 479.4,
+ "niveles_detalle": {
+  "regalias": 116.2,
+  "idh": 206.5,
+  "costo": 312.9,
+  "imp": 469.6
+ }
+}

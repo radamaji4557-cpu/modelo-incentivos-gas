@@ -1,0 +1,140 @@
+{
+ "central": {
+  "c": 0.0,
+  "y": 0.5,
+  "fraccion_titular": 0.188,
+  "participacion_estatal_marginal": 0.812,
+  "aumento_usd_mpc": 10.67,
+  "multiplo_precio": 19.7,
+  "costo_anual_musd": 2019,
+  "veces_incentivo": 58
+ },
+ "sin_participacion_ypfb": {
+  "c": 0.0,
+  "y": 0.0,
+  "fraccion_titular": 0.375,
+  "participacion_estatal_marginal": 0.625,
+  "aumento_usd_mpc": 5.33,
+  "multiplo_precio": 10.4,
+  "costo_anual_musd": 1010,
+  "veces_incentivo": 29
+ },
+ "anexo_d": [
+  {
+   "c": 0.0,
+   "y": 0.3,
+   "fraccion_titular": 0.262,
+   "participacion_estatal_marginal": 0.738,
+   "aumento_usd_mpc": 7.62,
+   "multiplo_precio": 14.4,
+   "costo_anual_musd": 1442,
+   "veces_incentivo": 41
+  },
+  {
+   "c": 0.0,
+   "y": 0.5,
+   "fraccion_titular": 0.188,
+   "participacion_estatal_marginal": 0.812,
+   "aumento_usd_mpc": 10.67,
+   "multiplo_precio": 19.7,
+   "costo_anual_musd": 2019,
+   "veces_incentivo": 58
+  },
+  {
+   "c": 0.0,
+   "y": 0.7,
+   "fraccion_titular": 0.113,
+   "participacion_estatal_marginal": 0.887,
+   "aumento_usd_mpc": 17.78,
+   "multiplo_precio": 32.2,
+   "costo_anual_musd": 3365,
+   "veces_incentivo": 97
+  },
+  {
+   "c": 0.25,
+   "y": 0.3,
+   "fraccion_titular": 0.322,
+   "participacion_estatal_marginal": 0.678,
+   "aumento_usd_mpc": 6.21,
+   "multiplo_precio": 11.9,
+   "costo_anual_musd": 1176,
+   "veces_incentivo": 34
+  },
+  {
+   "c": 0.25,
+   "y": 0.5,
+   "fraccion_titular": 0.266,
+   "participacion_estatal_marginal": 0.734,
+   "aumento_usd_mpc": 7.53,
+   "multiplo_precio": 14.2,
+   "costo_anual_musd": 1425,
+   "veces_incentivo": 41
+  },
+  {
+   "c": 0.25,
+   "y": 0.7,
+   "fraccion_titular": 0.209,
+   "participacion_estatal_marginal": 0.791,
+   "aumento_usd_mpc": 9.55,
+   "multiplo_precio": 17.8,
+   "costo_anual_musd": 1808,
+   "veces_incentivo": 52
+  },
+  {
+   "c": 0.35,
+   "y": 0.3,
+   "fraccion_titular": 0.346,
+   "participacion_estatal_marginal": 0.654,
+   "aumento_usd_mpc": 5.79,
+   "multiplo_precio": 11.2,
+   "costo_anual_musd": 1095,
+   "veces_incentivo": 32
+  },
+  {
+   "c": 0.35,
+   "y": 0.5,
+   "fraccion_titular": 0.297,
+   "participacion_estatal_marginal": 0.703,
+   "aumento_usd_mpc": 6.74,
+   "multiplo_precio": 12.8,
+   "costo_anual_musd": 1275,
+   "veces_incentivo": 37
+  },
+  {
+   "c": 0.35,
+   "y": 0.7,
+   "fraccion_titular": 0.248,
+   "participacion_estatal_marginal": 0.752,
+   "aumento_usd_mpc": 8.06,
+   "multiplo_precio": 15.1,
+   "costo_anual_musd": 1526,
+   "veces_incentivo": 44
+  }
+ ],
+ "respuesta_demanda": [
+  {
+   "elasticidad": -0.1,
+   "caida_consumo_pct": 21,
+   "gasto_adicional_musd": 1557,
+   "veces_incentivo": 45
+  },
+  {
+   "elasticidad": -0.2,
+   "caida_consumo_pct": 37,
+   "gasto_adicional_musd": 1189,
+   "veces_incentivo": 34
+  },
+  {
+   "elasticidad": -0.3,
+   "caida_consumo_pct": 50,
+   "gasto_adicional_musd": 898,
+   "veces_incentivo": 26
+  }
+ ],
+ "costo_por_sector_musd": {
+  "generacion_electrica": 747,
+  "redes": 848,
+  "consumidores_directos": 404
+ },
+ "electricidad_usd_mwh": 70.5
+}
