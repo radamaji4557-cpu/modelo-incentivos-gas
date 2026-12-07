@@ -2,6 +2,12 @@
 
 Modelo que acompaña el paper *Incentivos al gas: resultado fiscal y distributivo de aplicar desde 2026 la reforma a la Ley 767 (2026–2035)* (Raúl Mayta Jiménez, Maestría en Gestión y Políticas Públicas, Universidad Católica Boliviana, 2026).
 
+## Póster
+
+El póster de la defensa (A1) está en [`poster/Poster_incentivos_gas_A1.pdf`](poster/Poster_incentivos_gas_A1.pdf).
+
+![Vista previa del póster](poster/vista_previa.png)
+
 ## Qué calcula
 
 - El efecto fiscal neto, para el Estado consolidado, del incentivo del PL-106/2025-2026: US$2 por MPC de gas incremental destinado al mercado interno, sobre la línea base del plan de desarrollo.
