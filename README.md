@@ -2,6 +2,10 @@
 
 Modelo que acompaña el paper *Incentivos al gas: resultado fiscal y distributivo de aplicar desde 2026 la reforma a la Ley 767 (2026–2035)* (Raúl Mayta Jiménez, Maestría en Gestión y Políticas Públicas, Universidad Católica Boliviana, 2026).
 
+## Paper
+
+El paper completo está en [`paper/Incentivos_al_gas_paper.pdf`](paper/Incentivos_al_gas_paper.pdf).
+
 ## Póster
 
 El póster de la defensa (A1) está en [`poster/Poster_incentivos_gas_A1.pdf`](poster/Poster_incentivos_gas_A1.pdf).
